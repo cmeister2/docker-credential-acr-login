@@ -1,21 +1,4 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:best-practices",
-    "group:allNonMajor",
-    ":assignAndReview(cmeister2)",
-    ":automergeAll"
-  ],
-  "semanticCommits": "enabled",
-  "packageRules": [
-    {
-      "description": "Work around npm/cli#9800 when regenerating lockfiles with bundled dependencies",
-      "matchManagers": ["npm"],
-      "skipInstalls": false
-    },
-    {
-      "matchManagers": ["github-actions"],
-      "groupName": "github actions"
-    }
-  ]
+  "extends": ["github>cmeister2/renovate:yayornay"]
 }
